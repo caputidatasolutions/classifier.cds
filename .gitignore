@@ -1,0 +1,16 @@
+# R
+.Rproj.user
+.Rhistory
+.RData
+.Rprofile
+*.Rproj
+
+# Package build artifacts
+*.tar.gz
+*.zip
+src/*.o
+src/*.so
+
+# OS
+.DS_Store
+Thumbs.db

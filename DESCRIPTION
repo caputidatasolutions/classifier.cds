@@ -1,0 +1,27 @@
+Package: classifier.cds
+Title: AI-Powered Data Classification Using Claude
+Version: 0.1.0
+Authors@R: person("Cameron", "Caputi", email = "cameron@caputidatasolutions.com", role = c("aut", "cre"))
+Description: Classify tabular data into user-defined categories using Anthropic's 
+    Claude API. Supports automatic definition generation, manual definition building,
+    mirror ID privacy masking, and batch classification with token usage tracking.
+    Includes an optional Shiny interface launched via run_classifier().
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1
+Imports:
+    httr,
+    jsonlite,
+    dplyr,
+    readr,
+    readxl,
+    writexl,
+    lubridate,
+    tools,
+    shiny,
+    shinyjs,
+    DT
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
